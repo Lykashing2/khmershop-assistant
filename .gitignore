@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+dashboard/node_modules/
+
+# Environment — NEVER commit real credentials
+.env
+dashboard/.env
+.env.local
+.env.*.local
+
+# Build outputs
+dashboard/dist/
+dashboard/.vite/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# PWA generated assets (built at deploy time)
+dashboard/public/sw.js
+dashboard/public/workbox-*.js
